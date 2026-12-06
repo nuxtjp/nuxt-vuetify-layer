@@ -1,6 +1,6 @@
 # OSS source contract: nuxtjp/nuxt-vuetify-layer
 
-Nuxt 3とVuetify 3を組み合わせ、プラグイン・CSS・基本レイアウトを再利用できます。 / Start a Nuxt application with Vuetify plugins, styles and a basic layout already composed.
+Nuxt 4とVuetify 4を組み合わせ、プラグイン・CSS・基本レイアウトを再利用できます。 / Start a Nuxt application with Vuetify plugins, styles and a basic layout already composed.
 
 ## Responsibility boundary
 

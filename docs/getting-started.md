@@ -18,7 +18,7 @@ pnpm build
 
 ## How to assess the result
 
-- Reuse the declared Nuxt 3 and Vuetify 3 layer.
+- Use Nuxt 4.6.1 or later within Nuxt 4. The layer uses Vuetify 4.3.5.
 - Validate the integration through the included playground.
 
 A passing source-level check establishes only what that check observes. Keep missing configuration, unavailable services and unverified deployment paths visible.
