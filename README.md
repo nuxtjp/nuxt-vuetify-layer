@@ -66,8 +66,5 @@ Registry releases: [version tags and GitHub OIDC](docs/registry-release.md).
 
 ## Declared compatibility
 
-The current manifest pins Vuetify 4.2.6 and the development playground uses
-Nuxt 4. The peer declaration still names Nuxt 3 (`^3.21.11`); the playground
-build does not establish independent consumer acceptance for that peer range.
-Treat that declaration as an outstanding compatibility alignment, not proof of
-a Nuxt 3/Vuetify 3 implementation or a published Nuxt 4 consumer package.
+This layer supports Nuxt 4.6.1 or later within Nuxt 4 (`^4.6.1`). The
+included playground uses Nuxt 4.6.1 and Vuetify 4.3.5.
