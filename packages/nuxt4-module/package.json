@@ -1,0 +1,31 @@
+{
+  "name": "@nuxtjp/vuetify",
+  "private": true,
+  "version": "0.0.0-dev",
+  "type": "module",
+  "exports": "./module.ts",
+  "files": [
+    "module.ts",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "dependencies": {
+    "@nuxt/kit": "4.7.1",
+    "defu": "6.1.7",
+    "vuetify-nuxt-module": "0.19.4"
+  },
+  "peerDependencies": {
+    "nuxt": "^4.7.1",
+    "vuetify": "^4.3.5"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.22.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nuxtjp/nuxt-vuetify-layer.git",
+    "directory": "packages/nuxt4-module"
+  }
+}
